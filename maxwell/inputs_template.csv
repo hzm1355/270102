@@ -1,0 +1,16 @@
+field,unit,value,source_or_notes
+Maxwell_version,text,,
+design_type,2D_axisymmetric_or_3D,,choose_after_geometry_review
+active_volume_radius,mm,,
+active_volume_height,mm,,
+liquid_level,mm,,
+electrode_and_grid_geometry,STEP_or_native,,provide_file_and_revision
+field_cage_geometry,STEP_or_native,,provide_file_and_revision
+electrode_potentials,V,,list_each_electrode_and_reference_source
+liquid_xenon_relative_permittivity,dimensionless,,temperature_and_source_required
+gas_relative_permittivity,dimensionless,,if_gas_region_is_included
+insulator_materials,text,,material_and_source_required
+operating_temperature,K,,
+outer_boundary_definition,text,,
+mesh_convergence_metric,text,,state_sample_locations_and_tolerance
+field_export_grid,CSV_or_other,,coordinates_units_and_components
