@@ -9,10 +9,10 @@ the paper's relic-density, nuclear-response, recoil-rate, or likelihood code.
 
 ## Current status
 
-The user-provided screenshot confirms a Maxwell 3D design interface is
-available. A filesystem/PATH search did not locate its executable, so the
-installation path and version remain unverified. No `.aedt` project has been
-created or solved yet.
+The active Ansys Electronics Desktop window is Maxwell 3D Design, Ansys 2024
+R1. The generated STEP file is in `maxwell/LZ_TPC_WS2024_simplified.step`.
+Its STEP entity references and file framing were checked. It has not yet been
+imported into Maxwell, so CAD-kernel import and solver validation remain open.
 
 ## Model selection
 

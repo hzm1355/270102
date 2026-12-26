@@ -1,0 +1,7 @@
+step_body,Maxwell_assignment,initial_value,notes
+LXe_Drift_Volume,material=liquid xenon,,dielectric data at operating conditions still needed
+LXe_Above_Gate_Volume,material=liquid xenon,,5 mm above gate to liquid level
+GXe_Volume,material=xenon gas,,gas region extends to z=1500 mm
+Cathode_Surface_z0mm,Voltage,-18000 V,WS2024 candidate configuration
+Gate_Surface_z1456mm,Voltage,-4000 V,homogenized planar gate boundary
+Anode_Surface_z1469mm,Voltage,+3500 V,homogenized planar anode boundary

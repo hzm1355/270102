@@ -43,18 +43,22 @@ and electrode meshes to reproduce field nonuniformity.
 
 ## First Maxwell model
 
-Build the bulk-field model first. Use a full 3D design as selected in the
-screenshot, with a cylinder of radius 750 mm and the cathode-to-gate drift
-region of 1456 mm. Add the gate-to-anode region above the gate and place the
-liquid-gas interface 5 mm above the gate. Model the cathode, gate, and anode as
-conducting planes for the first pass. Represent the field cage with rings at
-the documented z positions and documented resistor-divider potentials once
-those values are available.
+An initial geometry file is available at
+`LZ_TPC_WS2024_simplified.step`. It contains faceted dielectric volumes for
+the liquid and gas, plus separate zero-thickness cathode, gate, and anode
+surfaces. `step_body_assignments.csv` maps the imported object names to the
+starting material and voltage assignments.
 
-This plane-and-ring model is for the bulk field. It does not resolve local
-enhancement at individual woven wires. A separate fine-scale model using the
-actual wire diameters, pitches, and mesh geometry is needed for local peak
-fields or grid transparency studies.
+The gate and anode are homogenized planar surfaces. This allows a first bulk
+field setup without pretending that the wire meshes are solid disks. Use a
+full 3D design as selected in the screenshot. The field cage and actual woven
+wire geometry are not included because their verified dimensions and voltage
+divider settings are still missing.
+
+This model is for a first bulk-field import test. It does not resolve the field
+cage or local enhancement at individual woven wires. A separate detailed model
+using actual wire diameters, pitches, and mesh geometry is needed for local
+peak fields or grid transparency studies.
 
 ## Materials and boundary conditions
 
